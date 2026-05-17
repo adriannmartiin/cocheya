@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Calculadora IVTM — Impuesto de Circulación 2026 | CocheYa</title>
+<meta name="description" content="Calcula el impuesto anual de circulación (IVTM) de tu coche según la potencia fiscal y el coeficiente municipal de tu ayuntamiento.">
+<link rel="canonical" href="https://cocheya.org/calculadora-ivtm.html">
+<meta name="robots" content="index,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head><body><header class="hdr"><div class="hdr-in"><a href="/" class="logo"><div class="logo-ic">🚗</div>Coche<span>Ya</span></a><nav class="mnav"><a href="/etiqueta-dgt.html" class="nb">Etiqueta DGT</a><a href="/calculadora-itv.html" class="nb">ITV</a><a href="/consumo-combustible.html" class="nb">Combustible</a><a href="/convertidor-kw-cv.html" class="nb">Potencia kW/CV</a><a href="/coste-transferencia.html" class="nb">Transferencia</a><a href="/calculadora-ivtm.html" class="nb on">IVTM</a><a href="/multas-dgt.html" class="nb">Multas DGT</a><a href="/coche-electrico.html" class="nb">Eléctrico</a></nav></div></header><section class="hero-calc"><div style="max-width:1200px;margin:0 auto;padding:0 20px"><div class="breadcrumb"><a href="/">Inicio</a> › <span>Calculadora de IVTM — Impuesto de Circulación</span></div><h1>🏛️ Calculadora de <em>IVTM</em> — Impuesto de Circulación</h1><p>Calcula el Impuesto sobre Vehículos de Tracción Mecánica (IVTM) introduciendo la potencia fiscal de tu vehículo y el coeficiente municipal de tu ayuntamiento.</p></div></section><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><main class="mc-sm">
+<div class="calc-box">
+  <div class="calc-title">🏛️ ¿Cuánto pago de impuesto de circulación?</div>
+  <div class="cform">
+    <div class="frow">
+      <div class="fg"><label class="flbl">Potencia fiscal (CV fiscal)</label><input type="number" class="finp" id="iv-cv" placeholder="14.5" step="0.1" min="1"></div>
+      <div class="fg"><label class="flbl">Coeficiente municipal</label>
+        <select class="fsel" id="iv-coef">
+          <option value="1.0">×1.0 (mínimo legal)</option>
+          <option value="1.2">×1.2</option>
+          <option value="1.4">×1.4</option>
+          <option value="1.6" selected>×1.6 (media española)</option>
+          <option value="1.8">×1.8</option>
+          <option value="2.0">×2.0 (máximo legal)</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-calc" onclick="calcIVTM()">Calcular IVTM</button>
+  </div>
+  <div id="result"></div>
+  <p class="infon"><strong>¿Dónde encuentro mis CV fiscales?</strong> En el permiso de circulación (ficha técnica), apartado P.73 o en el recibo del IVTM del año anterior. Para el coeficiente de tu municipio, consulta la ordenanza fiscal o llama al ayuntamiento.</p>
+</div>
+<div class="calc-box" style="background:var(--g50)">
+  <p class="stitle">📋 Tabla de cuotas base IVTM 2026 (Ley de Haciendas Locales)</p>
+  <table style="width:100%;border-collapse:collapse;font-size:13.5px">
+    <thead><tr style="background:var(--navy)"><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">Potencia fiscal</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px;text-align:right">Cuota base</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px;text-align:right">Con ×1.6 (media)</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:8px 10px">Hasta 8 CV fiscal</td><td style="padding:8px 10px;text-align:right;font-weight:700">12,62 €</td><td style="padding:8px 10px;text-align:right;color:var(--amber);font-weight:700">20,19 €</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:8px 10px">De 8,01 a 11,99 CV fiscal</td><td style="padding:8px 10px;text-align:right;font-weight:700">34,08 €</td><td style="padding:8px 10px;text-align:right;color:var(--amber);font-weight:700">54,53 €</td></tr>
+      <tr><td style="padding:8px 10px">De 12 a 15,99 CV fiscal</td><td style="padding:8px 10px;text-align:right;font-weight:700">71,94 €</td><td style="padding:8px 10px;text-align:right;color:var(--amber);font-weight:700">115,10 €</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:8px 10px">De 16 a 19,99 CV fiscal</td><td style="padding:8px 10px;text-align:right;font-weight:700">112,92 €</td><td style="padding:8px 10px;text-align:right;color:var(--amber);font-weight:700">180,67 €</td></tr>
+      <tr><td style="padding:8px 10px">20 o más CV fiscal</td><td style="padding:8px 10px;text-align:right;font-weight:700">141,14 €</td><td style="padding:8px 10px;text-align:right;color:var(--amber);font-weight:700">225,82 €</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="related"><p class="stitle">🔗 Otras herramientas</p><div class="related-grid"><a href="/convertidor-kw-cv.html" class="rel-card"><div class="rel-ic">⚡</div><div><div class="rel-t">Potencia kW/CV</div><div class="rel-d">Convierte y consulta CV fiscales</div></div></a><a href="/coste-transferencia.html" class="rel-card"><div class="rel-ic">📋</div><div><div class="rel-t">Transferencia</div><div class="rel-d">ITP + tasa DGT + gestoría</div></div></a><a href="/calculadora-itv.html" class="rel-card"><div class="rel-ic">🔧</div><div><div class="rel-t">Próxima ITV</div><div class="rel-d">¿Cuándo te toca la ITV?</div></div></a><a href="/coste-total-coche.html" class="rel-card"><div class="rel-ic">💰</div><div><div class="rel-t">Coste Total Anual</div><div class="rel-d">Todos los gastos juntos</div></div></a></div></div></main><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><footer class="ftr"><div class="ftr-in"><div class="flogo">Coche<span>Ya</span></div><p class="fdesc">Herramientas gratuitas para conductores españoles.</p><div class="flinks"><a href="/">Inicio</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></div><p class="fcopy">© 2026 CocheYa.org · Resultados orientativos.</p></div></footer></body></html><script>
+function calcIVTM(){
+  var cv=parseFloat(document.getElementById('iv-cv').value),coef=parseFloat(document.getElementById('iv-coef').value),el=document.getElementById('result');
+  if(!cv||cv<=0){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ Introduce la potencia fiscal</p>';return}
+  var base;if(cv<=8)base=12.62;else if(cv<=11.99)base=34.08;else if(cv<=15.99)base=71.94;else if(cv<=19.99)base=112.92;else base=141.14;
+  var fin=base*coef;
+  el.innerHTML='<div class="res vis"><div class="rmain">'+fin.toFixed(2)+' €/año</div><div class="rlbl">IVTM estimado con coeficiente ×'+coef+'</div><div class="rrows"><div class="rr"><span class="rk">Cuota base estatal</span><span class="rv">'+base.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Coeficiente municipal</span><span class="rv">×'+coef+'</span></div><div class="rr"><span class="rk">Cuota final estimada</span><span class="rv warn">'+fin.toFixed(2)+' €/año</span></div><div class="rr"><span class="rk">Equivalente mensual</span><span class="rv">'+(fin/12).toFixed(2)+' €/mes</span></div></div></div>';
+}
+</script>

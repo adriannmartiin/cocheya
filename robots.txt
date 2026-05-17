@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cocheya.org/sitemap.xml

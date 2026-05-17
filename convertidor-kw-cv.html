@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Convertidor kW a CV — Potencia Fiscal y IVTM | CocheYa 2026</title>
+<meta name="description" content="Convierte fácilmente kilovatios a caballos de vapor y viceversa. Incluye calculadora de potencia fiscal para el impuesto de circulación IVTM.">
+<link rel="canonical" href="https://cocheya.org/convertidor-kw-cv.html">
+<meta name="robots" content="index,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head><body><header class="hdr"><div class="hdr-in"><a href="/" class="logo"><div class="logo-ic">🚗</div>Coche<span>Ya</span></a><nav class="mnav"><a href="/etiqueta-dgt.html" class="nb">Etiqueta DGT</a><a href="/calculadora-itv.html" class="nb">ITV</a><a href="/consumo-combustible.html" class="nb">Combustible</a><a href="/convertidor-kw-cv.html" class="nb on">Potencia kW/CV</a><a href="/coste-transferencia.html" class="nb">Transferencia</a><a href="/calculadora-ivtm.html" class="nb">IVTM</a><a href="/multas-dgt.html" class="nb">Multas DGT</a><a href="/coche-electrico.html" class="nb">Eléctrico</a></nav></div></header><section class="hero-calc"><div style="max-width:1200px;margin:0 auto;padding:0 20px"><div class="breadcrumb"><a href="/">Inicio</a> › <span>Convertidor kW ↔ CV y Potencia Fiscal</span></div><h1>⚡ Convertidor <em>kW ↔ CV</em> y Potencia Fiscal</h1><p>Convierte entre kilovatios (kW) y caballos de vapor (CV). También puedes introducir la potencia fiscal de tu vehículo para conocer tu tramo del IVTM.</p></div></section><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><main class="mc-sm">
+<div class="calc-box">
+  <div class="calc-title">⚡ Convertir potencia</div>
+  <div class="cform">
+    <div class="fg"><label class="flbl">Valor a convertir</label><input type="number" class="finp" id="pt-v" placeholder="100" min="1" step="0.1"></div>
+    <div class="fg"><label class="flbl">Unidad de entrada</label>
+      <select class="fsel" id="pt-u">
+        <option value="kw">Kilovatios (kW) → Caballos de vapor (CV)</option>
+        <option value="cv">Caballos de vapor (CV) → Kilovatios (kW)</option>
+        <option value="cvf">CV fiscal → Cuota base IVTM (tramo)</option>
+      </select>
+    </div>
+    <button class="btn-calc" onclick="calcPot()">Convertir</button>
+  </div>
+  <div id="result"></div>
+  <p class="infon"><strong>¿Dónde están mis datos?</strong> La potencia en kW/CV está en la ficha técnica del vehículo (permiso de circulación), apartado P.2 o P.73. Los CV fiscales también aparecen en ese documento.</p>
+</div>
+<div class="calc-box" style="background:var(--g50)">
+  <p class="stitle">📋 Tabla de conversión rápida kW / CV</p>
+  <table style="width:100%;border-collapse:collapse;font-size:13px">
+    <thead><tr style="background:var(--navy)"><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">kW</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">CV (PS)</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">Tipo de vehículo típico</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:7px 10px;font-weight:700">55 kW</td><td style="padding:7px 10px">75 CV</td><td style="padding:7px 10px">Utilitario pequeño</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:7px 10px;font-weight:700">85 kW</td><td style="padding:7px 10px">116 CV</td><td style="padding:7px 10px">Turismo compacto</td></tr>
+      <tr><td style="padding:7px 10px;font-weight:700">110 kW</td><td style="padding:7px 10px">150 CV</td><td style="padding:7px 10px">Turismo mediano/berlina</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:7px 10px;font-weight:700">150 kW</td><td style="padding:7px 10px">204 CV</td><td style="padding:7px 10px">SUV / berlina deportiva</td></tr>
+      <tr><td style="padding:7px 10px;font-weight:700">220 kW</td><td style="padding:7px 10px">299 CV</td><td style="padding:7px 10px">Deportivo / premium</td></tr>
+    </tbody>
+  </table>
+  <p class="infon" style="margin-top:10px"><strong>1 kW = 1.35962 CV</strong> (norma ISO). El CV fiscal (para IVTM) es una unidad diferente, de cálculo tributario, que aparece en la ficha técnica.</p>
+</div>
+<div class="related"><p class="stitle">🔗 Otras herramientas</p><div class="related-grid"><a href="/calculadora-ivtm.html" class="rel-card"><div class="rel-ic">🏛️</div><div><div class="rel-t">IVTM</div><div class="rel-d">Impuesto de circulación anual</div></div></a><a href="/etiqueta-dgt.html" class="rel-card"><div class="rel-ic">🏷️</div><div><div class="rel-t">Etiqueta DGT</div><div class="rel-d">CERO, ECO, C, B o sin etiqueta</div></div></a><a href="/consumo-combustible.html" class="rel-card"><div class="rel-ic">⛽</div><div><div class="rel-t">Coste Combustible</div><div class="rel-d">Gasto por viaje, mes y año</div></div></a><a href="/coste-transferencia.html" class="rel-card"><div class="rel-ic">📋</div><div><div class="rel-t">Transferencia</div><div class="rel-d">ITP + tasa DGT + gestoría</div></div></a></div></div></main><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><footer class="ftr"><div class="ftr-in"><div class="flogo">Coche<span>Ya</span></div><p class="fdesc">Herramientas gratuitas para conductores españoles.</p><div class="flinks"><a href="/">Inicio</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></div><p class="fcopy">© 2026 CocheYa.org · Resultados orientativos.</p></div></footer></body></html><script>
+function calcPot(){
+  var v=parseFloat(document.getElementById('pt-v').value),u=document.getElementById('pt-u').value,el=document.getElementById('result');
+  if(!v||v<=0){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ Introduce un valor válido</p>';return}
+  if(u==='kw'){var cv=(v*1.35962),hp=(v*1.34102);el.innerHTML='<div class="res vis"><div class="rmain">'+cv.toFixed(1)+' CV</div><div class="rlbl">Equivalencia de '+v+' kW</div><div class="rrows"><div class="rr"><span class="rk">Caballos de vapor (CV)</span><span class="rv good">'+cv.toFixed(2)+' CV</span></div><div class="rr"><span class="rk">Horsepower UK (HP)</span><span class="rv">'+hp.toFixed(2)+' HP</span></div><div class="rr"><span class="rk">Kilovatios (kW)</span><span class="rv">'+v+' kW</span></div></div></div>';}
+  else if(u==='cv'){var kw=(v/1.35962);el.innerHTML='<div class="res vis"><div class="rmain">'+kw.toFixed(1)+' kW</div><div class="rlbl">Equivalencia de '+v+' CV</div><div class="rrows"><div class="rr"><span class="rk">Kilovatios (kW)</span><span class="rv good">'+kw.toFixed(2)+' kW</span></div><div class="rr"><span class="rk">Caballos de vapor (CV)</span><span class="rv">'+v+' CV</span></div></div></div>';}
+  else{var tramos=[[8,12.62,'hasta 8'],[11.99,34.08,'8,01-11,99'],[15.99,71.94,'12-15,99'],[19.99,112.92,'16-19,99'],[Infinity,141.14,'20 o más']],tr=tramos.find(function(t){return v<=t[0]}),b=tr[1];el.innerHTML='<div class="res vis"><div class="rmain">'+b.toFixed(2)+' €/año</div><div class="rlbl">Cuota base IVTM — tramo '+tr[2]+' CV fiscal</div><div class="rrows"><div class="rr"><span class="rk">Cuota base estatal</span><span class="rv">'+b.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Con coef. ×1.6 (media España)</span><span class="rv warn">'+(b*1.6).toFixed(2)+' €</span></div><div class="rr"><span class="rk">Con coef. ×2.0 (máximo legal)</span><span class="rv bad">'+(b*2).toFixed(2)+' €</span></div></div></div>';}
+}
+</script>

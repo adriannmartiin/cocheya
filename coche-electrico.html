@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Calculadora Coche Eléctrico — Autonomía, Carga y Ahorro vs Gasolina | CocheYa 2026</title>
+<meta name="description" content="Calcula la autonomía real de tu coche eléctrico, el coste de carga y cuánto ahorras al año comparado con un coche de gasolina. Gratis 2026.">
+<link rel="canonical" href="https://cocheya.org/coche-electrico.html">
+<meta name="robots" content="index,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head><body><header class="hdr"><div class="hdr-in"><a href="/" class="logo"><div class="logo-ic">🚗</div>Coche<span>Ya</span></a><nav class="mnav"><a href="/etiqueta-dgt.html" class="nb">Etiqueta DGT</a><a href="/calculadora-itv.html" class="nb">ITV</a><a href="/consumo-combustible.html" class="nb">Combustible</a><a href="/convertidor-kw-cv.html" class="nb">Potencia kW/CV</a><a href="/coste-transferencia.html" class="nb">Transferencia</a><a href="/calculadora-ivtm.html" class="nb">IVTM</a><a href="/multas-dgt.html" class="nb">Multas DGT</a><a href="/coche-electrico.html" class="nb on">Eléctrico</a></nav></div></header><section class="hero-calc"><div style="max-width:1200px;margin:0 auto;padding:0 20px"><div class="breadcrumb"><a href="/">Inicio</a> › <span>Calculadora de Coche Eléctrico</span></div><h1>🔋 Calculadora de <em>Coche Eléctrico</em></h1><p>Calcula la autonomía real de tu vehículo eléctrico, el coste de cada carga completa y el ahorro anual frente a un coche de gasolina equivalente.</p></div></section><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><main class="mc-sm">
+<div class="calc-box">
+  <div class="calc-title">🔋 Autonomía y coste de carga</div>
+  <div class="cform">
+    <div class="frow">
+      <div class="fg"><label class="flbl">Capacidad batería (kWh)</label><input type="number" class="finp" id="ev-bat" placeholder="60" min="10" max="200"></div>
+      <div class="fg"><label class="flbl">Consumo real (kWh/100km)</label><input type="number" class="finp" id="ev-con" placeholder="18" step="0.5" min="8"></div>
+    </div>
+    <div class="frow">
+      <div class="fg"><label class="flbl">Precio electricidad (€/kWh)</label><input type="number" class="finp" id="ev-luz" placeholder="0.18" step="0.01" min="0.05"></div>
+      <div class="fg"><label class="flbl">Km al año</label><input type="number" class="finp" id="ev-km" placeholder="15000" min="1000"></div>
+    </div>
+  </div>
+  <div class="calc-title" style="font-size:15px;margin-top:4px">⛽ Comparativa con gasolina (opcional)</div>
+  <div class="cform">
+    <div class="frow">
+      <div class="fg"><label class="flbl">Precio gasolina (€/L)</label><input type="number" class="finp" id="ev-gp" placeholder="1.65" step="0.01"></div>
+      <div class="fg"><label class="flbl">Consumo gasolina (L/100km)</label><input type="number" class="finp" id="ev-gc" placeholder="7.5" step="0.1"></div>
+    </div>
+    <button class="btn-calc" onclick="calcEV()">Calcular y comparar</button>
+  </div>
+  <div id="result"></div>
+</div>
+<div class="calc-box" style="background:var(--g50)">
+  <p class="stitle">📊 Referencia: consumo de eléctricos populares en España</p>
+  <table style="width:100%;border-collapse:collapse;font-size:13px">
+    <thead><tr style="background:var(--navy)"><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">Modelo</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px;text-align:center">Batería</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px;text-align:center">Consumo real</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px;text-align:center">Autonomía real</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:7px 10px">Renault Zoe</td><td style="padding:7px 10px;text-align:center">52 kWh</td><td style="padding:7px 10px;text-align:center">17 kWh/100km</td><td style="padding:7px 10px;text-align:center;color:var(--green);font-weight:700">~300 km</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:7px 10px">Tesla Model 3 SR</td><td style="padding:7px 10px;text-align:center">60 kWh</td><td style="padding:7px 10px;text-align:center">15 kWh/100km</td><td style="padding:7px 10px;text-align:center;color:var(--green);font-weight:700">~400 km</td></tr>
+      <tr><td style="padding:7px 10px">Hyundai IONIQ 6</td><td style="padding:7px 10px;text-align:center">77 kWh</td><td style="padding:7px 10px;text-align:center">14 kWh/100km</td><td style="padding:7px 10px;text-align:center;color:var(--green);font-weight:700">~540 km</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:7px 10px">Seat MÓ / Peugeot e-208</td><td style="padding:7px 10px;text-align:center">50 kWh</td><td style="padding:7px 10px;text-align:center">17-18 kWh/100km</td><td style="padding:7px 10px;text-align:center;color:var(--amber);font-weight:700">~270 km</td></tr>
+    </tbody>
+  </table>
+  <p class="infon" style="margin-top:10px">La autonomía real puede variar un 20-30% respecto al ciclo WLTP según temperatura, velocidad y uso del climatizador.</p>
+</div>
+<div class="related"><p class="stitle">🔗 Otras herramientas</p><div class="related-grid"><a href="/etiqueta-dgt.html" class="rel-card"><div class="rel-ic">🏷️</div><div><div class="rel-t">Etiqueta DGT</div><div class="rel-d">Tu eléctrico tiene etiqueta CERO</div></div></a><a href="/consumo-combustible.html" class="rel-card"><div class="rel-ic">⛽</div><div><div class="rel-t">Coste Combustible</div><div class="rel-d">Gasto en gasolina vs km</div></div></a><a href="/coste-total-coche.html" class="rel-card"><div class="rel-ic">💰</div><div><div class="rel-t">Coste Total Anual</div><div class="rel-d">Todos los gastos juntos</div></div></a><a href="/calculadora-ivtm.html" class="rel-card"><div class="rel-ic">🏛️</div><div><div class="rel-t">IVTM</div><div class="rel-d">Impuesto de circulación</div></div></a></div></div></main><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><footer class="ftr"><div class="ftr-in"><div class="flogo">Coche<span>Ya</span></div><p class="fdesc">Herramientas gratuitas para conductores españoles.</p><div class="flinks"><a href="/">Inicio</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></div><p class="fcopy">© 2026 CocheYa.org · Resultados orientativos.</p></div></footer></body></html><script>
+function calcEV(){
+  var bat=parseFloat(document.getElementById('ev-bat').value),con=parseFloat(document.getElementById('ev-con').value),luz=parseFloat(document.getElementById('ev-luz').value),km=parseFloat(document.getElementById('ev-km').value),gp=parseFloat(document.getElementById('ev-gp').value)||0,gc=parseFloat(document.getElementById('ev-gc').value)||0,el=document.getElementById('result');
+  if(!bat||!con||!luz||!km){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ Completa los campos del vehículo eléctrico</p>';return}
+  var auto=bat/con*100,carga=bat*luz,cAno=km/100*con*luz,cKm=cAno/km;
+  var html='<div class="res vis"><div class="rmain">'+Math.round(auto)+' km</div><div class="rlbl">Autonomía real estimada con batería completa</div><div class="rrows"><div class="rr"><span class="rk">Autonomía batería llena</span><span class="rv good">'+Math.round(auto)+' km</span></div><div class="rr"><span class="rk">Coste carga completa</span><span class="rv">'+carga.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Coste por km</span><span class="rv">'+cKm.toFixed(3)+' €/km</span></div><div class="rr"><span class="rk">Gasto eléctrico anual ('+km.toLocaleString('es-ES')+' km)</span><span class="rv warn">'+cAno.toFixed(2)+' €</span></div></div></div>';
+  if(gp&&gc){var gAno=km/100*gc*gp,ah=gAno-cAno,gKm=gAno/km;html+='<div class="res vis" style="margin-top:8px"><div class="rmain" style="color:var(--green)">'+ah.toFixed(2)+' € ahorro/año</div><div class="rlbl">Comparativa eléctrico vs gasolina ('+km.toLocaleString('es-ES')+' km/año)</div><div class="rrows"><div class="rr"><span class="rk">Gasto gasolina/año</span><span class="rv bad">'+gAno.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Gasto eléctrico/año</span><span class="rv good">'+cAno.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Coste/km gasolina</span><span class="rv bad">'+gKm.toFixed(3)+' €/km</span></div><div class="rr"><span class="rk">Coste/km eléctrico</span><span class="rv good">'+cKm.toFixed(3)+' €/km</span></div><div class="rr sep-r"><span class="rk" style="font-weight:700">Ahorro anual estimado</span><span class="rv good" style="font-size:16px">'+ah.toFixed(2)+' €</span></div></div></div>';}
+  el.innerHTML=html;
+}
+</script>

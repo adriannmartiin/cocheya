@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Calculadora Coste Total de un Coche al Año — CocheYa 2026</title>
+<meta name="description" content="Calcula cuánto te cuesta realmente tener un coche al año en España: combustible, seguro, ITV, IVTM, mantenimiento, financiación y aparcamiento.">
+<link rel="canonical" href="https://cocheya.org/coste-total-coche.html">
+<meta name="robots" content="index,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head><body><header class="hdr"><div class="hdr-in"><a href="/" class="logo"><div class="logo-ic">🚗</div>Coche<span>Ya</span></a><nav class="mnav"><a href="/etiqueta-dgt.html" class="nb">Etiqueta DGT</a><a href="/calculadora-itv.html" class="nb">ITV</a><a href="/consumo-combustible.html" class="nb">Combustible</a><a href="/convertidor-kw-cv.html" class="nb">Potencia kW/CV</a><a href="/coste-transferencia.html" class="nb">Transferencia</a><a href="/calculadora-ivtm.html" class="nb">IVTM</a><a href="/multas-dgt.html" class="nb">Multas DGT</a><a href="/coche-electrico.html" class="nb">Eléctrico</a></nav></div></header><section class="hero-calc"><div style="max-width:1200px;margin:0 auto;padding:0 20px"><div class="breadcrumb"><a href="/">Inicio</a> › <span>Coste Total de un Coche al Año</span></div><h1>💰 Coste Total de un <em>Coche al Año</em></h1><p>Calcula cuánto te cuesta realmente tener un coche en España incluyendo todos los gastos: combustible, seguro, IVTM, ITV, mantenimiento, financiación y aparcamiento.</p></div></section><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><main class="mc-sm">
+<div class="calc-box">
+  <div class="calc-title">💰 ¿Cuánto me cuesta el coche al año?</div>
+  <div class="cform">
+    <div class="frow">
+      <div class="fg"><label class="flbl">Km anuales</label><input type="number" class="finp" id="ct-km" placeholder="15000" min="0"></div>
+      <div class="fg"><label class="flbl">Consumo (L/100km)</label><input type="number" class="finp" id="ct-con" placeholder="7.5" step="0.1"></div>
+    </div>
+    <div class="frow">
+      <div class="fg"><label class="flbl">Precio combustible (€/L)</label><input type="number" class="finp" id="ct-cp" placeholder="1.65" step="0.01"></div>
+      <div class="fg"><label class="flbl">Seguro anual (€)</label><input type="number" class="finp" id="ct-seg" placeholder="600" min="0"></div>
+    </div>
+    <div class="frow">
+      <div class="fg"><label class="flbl">IVTM anual (€)</label><input type="number" class="finp" id="ct-ivtm" placeholder="115" min="0"></div>
+      <div class="fg"><label class="flbl">ITV (€/año equiv.)</label><input type="number" class="finp" id="ct-itv" placeholder="35" min="0"></div>
+    </div>
+    <div class="frow">
+      <div class="fg"><label class="flbl">Mantenimiento anual (€)</label><input type="number" class="finp" id="ct-mant" placeholder="400" min="0"></div>
+      <div class="fg"><label class="flbl">Aparcamiento / parking (€/mes)</label><input type="number" class="finp" id="ct-park" placeholder="0" min="0"></div>
+    </div>
+    <div class="fg"><label class="flbl">Cuota financiación / leasing (€/mes)</label><input type="number" class="finp" id="ct-fin" placeholder="0" min="0"></div>
+    <button class="btn-calc" onclick="calcCT()">Calcular coste total</button>
+  </div>
+  <div id="result"></div>
+  <p class="infon">Los valores por defecto son estimaciones medias para un turismo mediano en España 2026. Ajústalos a tu situación real para obtener el coste más preciso.</p>
+</div>
+<div class="related"><p class="stitle">🔗 Otras herramientas</p><div class="related-grid"><a href="/consumo-combustible.html" class="rel-card"><div class="rel-ic">⛽</div><div><div class="rel-t">Coste Combustible</div><div class="rel-d">Gasto por viaje, mes y año</div></div></a><a href="/calculadora-ivtm.html" class="rel-card"><div class="rel-ic">🏛️</div><div><div class="rel-t">IVTM</div><div class="rel-d">Impuesto anual de circulación</div></div></a><a href="/coche-electrico.html" class="rel-card"><div class="rel-ic">🔋</div><div><div class="rel-t">Coche Eléctrico</div><div class="rel-d">¿Cuánto ahorras vs gasolina?</div></div></a><a href="/calculadora-itv.html" class="rel-card"><div class="rel-ic">🔧</div><div><div class="rel-t">Próxima ITV</div><div class="rel-d">Cuándo te toca y cuánto cuesta</div></div></a></div></div></main><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><footer class="ftr"><div class="ftr-in"><div class="flogo">Coche<span>Ya</span></div><p class="fdesc">Herramientas gratuitas para conductores españoles.</p><div class="flinks"><a href="/">Inicio</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></div><p class="fcopy">© 2026 CocheYa.org · Resultados orientativos.</p></div></footer></body></html><script>
+function calcCT(){
+  var km=parseFloat(document.getElementById('ct-km').value)||0,con=parseFloat(document.getElementById('ct-con').value)||0,cp=parseFloat(document.getElementById('ct-cp').value)||0,seg=parseFloat(document.getElementById('ct-seg').value)||0,ivtm=parseFloat(document.getElementById('ct-ivtm').value)||0,itv=parseFloat(document.getElementById('ct-itv').value)||0,mant=parseFloat(document.getElementById('ct-mant').value)||0,park=(parseFloat(document.getElementById('ct-park').value)||0)*12,fin=(parseFloat(document.getElementById('ct-fin').value)||0)*12,el=document.getElementById('result');
+  var comb=km/100*con*cp,total=comb+seg+ivtm+itv+mant+park+fin;
+  if(total<=0){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ Introduce al menos algunos valores</p>';return}
+  el.innerHTML='<div class="res vis"><div class="rmain">'+total.toFixed(2)+' €/año</div><div class="rlbl">Coste total estimado de tu coche al año</div><div class="rrows"><div class="rr"><span class="rk">Combustible ('+km.toLocaleString('es-ES')+' km)</span><span class="rv warn">'+comb.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Seguro</span><span class="rv">'+seg.toFixed(2)+' €</span></div><div class="rr"><span class="rk">IVTM (impuesto circulación)</span><span class="rv">'+ivtm.toFixed(2)+' €</span></div><div class="rr"><span class="rk">ITV (amortizado)</span><span class="rv">'+itv.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Mantenimiento</span><span class="rv">'+mant.toFixed(2)+' €</span></div>'+(park>0?'<div class="rr"><span class="rk">Aparcamiento anual</span><span class="rv">'+park.toFixed(2)+' €</span></div>':'')+(fin>0?'<div class="rr"><span class="rk">Financiación/leasing anual</span><span class="rv">'+fin.toFixed(2)+' €</span></div>':'')+'<div class="rr sep-r"><span class="rk" style="font-weight:700">TOTAL ANUAL</span><span class="rv bad" style="font-size:16px">'+total.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Equivalente mensual</span><span class="rv warn">'+(total/12).toFixed(2)+' €/mes</span></div><div class="rr"><span class="rk">Coste por kilómetro</span><span class="rv">'+(km>0?(total/km).toFixed(3):'—')+' €/km</span></div></div></div>';
+}
+</script>

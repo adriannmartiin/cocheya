@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Calculadora de ITV — ¿Cuándo me Toca la ITV? | CocheYa 2026</title>
+<meta name="description" content="Calcula cuándo te toca la próxima ITV según la fecha de matriculación de tu turismo, moto o furgoneta. Gratis y actualizado 2026.">
+<link rel="canonical" href="https://cocheya.org/calculadora-itv.html">
+<meta name="robots" content="index,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head><body><header class="hdr"><div class="hdr-in"><a href="/" class="logo"><div class="logo-ic">🚗</div>Coche<span>Ya</span></a><nav class="mnav"><a href="/etiqueta-dgt.html" class="nb">Etiqueta DGT</a><a href="/calculadora-itv.html" class="nb on">ITV</a><a href="/consumo-combustible.html" class="nb">Combustible</a><a href="/convertidor-kw-cv.html" class="nb">Potencia kW/CV</a><a href="/coste-transferencia.html" class="nb">Transferencia</a><a href="/calculadora-ivtm.html" class="nb">IVTM</a><a href="/multas-dgt.html" class="nb">Multas DGT</a><a href="/coche-electrico.html" class="nb">Eléctrico</a></nav></div></header><section class="hero-calc"><div style="max-width:1200px;margin:0 auto;padding:0 20px"><div class="breadcrumb"><a href="/">Inicio</a> › <span>Calculadora de Próxima ITV</span></div><h1>🔧 Calculadora de <em>Próxima ITV</em></h1><p>Introduce la fecha de primera matriculación de tu vehículo y calcula cuándo te toca la próxima Inspección Técnica de Vehículos. Valido para turismos, motos y furgonetas.</p></div></section><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><main class="mc-sm">
+<div class="calc-box">
+  <div class="calc-title">🔧 ¿Cuándo me toca la ITV?</div>
+  <div class="cform">
+    <div class="frow">
+      <div class="fg"><label class="flbl">Fecha 1ª matriculación</label><input type="date" class="finp" id="itv-f"></div>
+      <div class="fg"><label class="flbl">Tipo de vehículo</label>
+        <select class="fsel" id="itv-t">
+          <option value="turismo">Turismo / Furgoneta</option>
+          <option value="moto">Motocicleta</option>
+          <option value="hist">Vehículo histórico (+30 años)</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-calc" onclick="calcITV()">Ver mi próxima ITV</button>
+  </div>
+  <div id="result"></div>
+</div>
+<div class="calc-box" style="background:var(--g50)">
+  <p class="stitle">📋 Periodicidad de la ITV en España</p>
+  <table style="width:100%;border-collapse:collapse;font-size:13.5px">
+    <thead><tr style="background:var(--navy)"><th style="color:white;padding:8px 10px;text-align:left;font-family:var(--fd);font-size:11px">Antigüedad</th><th style="color:white;padding:8px 10px;text-align:left;font-family:var(--fd);font-size:11px">Turismos / Furgonetas</th><th style="color:white;padding:8px 10px;text-align:left;font-family:var(--fd);font-size:11px">Motos</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:8px 10px;font-weight:700">0-4 años</td><td style="padding:8px 10px;color:var(--green)">✅ Exento (no ITV)</td><td style="padding:8px 10px;color:var(--green)">✅ Exento (no ITV)</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:8px 10px;font-weight:700">4-10 años</td><td style="padding:8px 10px">Cada 2 años</td><td style="padding:8px 10px">Cada 2 años</td></tr>
+      <tr><td style="padding:8px 10px;font-weight:700">+10 años</td><td style="padding:8px 10px;color:var(--amber);font-weight:600">Cada año</td><td style="padding:8px 10px;color:var(--amber);font-weight:600">Cada año</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:8px 10px;font-weight:700">+30 años (histórico)</td><td colspan="2" style="padding:8px 10px;color:var(--blue)">Cada 2 años (régimen especial)</td></tr>
+    </tbody>
+  </table>
+  <p class="infon" style="margin-top:10px">Circular con ITV caducada es una <strong>infracción grave: 200€</strong> si lleva más de 2 meses caducada. Si lleva menos de 2 meses, infracción leve: 100€.</p>
+</div>
+<div class="related"><p class="stitle">🔗 Otras herramientas</p><div class="related-grid"><a href="/etiqueta-dgt.html" class="rel-card"><div class="rel-ic">🏷️</div><div><div class="rel-t">Etiqueta DGT</div><div class="rel-d">CERO, ECO, C, B o sin etiqueta</div></div></a><a href="/calculadora-ivtm.html" class="rel-card"><div class="rel-ic">🏛️</div><div><div class="rel-t">IVTM</div><div class="rel-d">Impuesto de circulación anual</div></div></a><a href="/multas-dgt.html" class="rel-card"><div class="rel-ic">🚨</div><div><div class="rel-t">Multas DGT</div><div class="rel-d">Infracciones, importes y puntos</div></div></a><a href="/coste-total-coche.html" class="rel-card"><div class="rel-ic">💰</div><div><div class="rel-t">Coste Total Anual</div><div class="rel-d">Todos los gastos de tu coche</div></div></a></div></div></main><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><footer class="ftr"><div class="ftr-in"><div class="flogo">Coche<span>Ya</span></div><p class="fdesc">Herramientas gratuitas para conductores españoles.</p><div class="flinks"><a href="/">Inicio</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></div><p class="fcopy">© 2026 CocheYa.org · Resultados orientativos. Consulta siempre fuentes oficiales.</p></div></footer></body></html><script>
+function calcITV(){
+  var fStr=document.getElementById('itv-f').value,tipo=document.getElementById('itv-t').value,el=document.getElementById('result');
+  if(!fStr){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ Introduce la fecha de primera matriculación</p>';return}
+  var mat=new Date(fStr),hoy=new Date();
+  if(mat>hoy){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ La fecha no puede ser futura</p>';return}
+  var edad=(hoy-mat)/(365.25*24*60*60*1000);
+  if(tipo==='hist'){el.innerHTML='<div class="res vis"><div class="rmain">🏆 Vehículo histórico</div><div class="rlbl">'+Math.floor(edad)+' años de antigüedad</div><div class="rrows"><div class="rr"><span class="rk">Periodicidad</span><span class="rv good">Cada 2 años</span></div><div class="rr"><span class="rk">Régimen</span><span class="rv">Especial (vehículo histórico)</span></div></div></div>';return}
+  var proxima,step=2;
+  proxima=new Date(mat);proxima.setFullYear(proxima.getFullYear()+4);
+  if(edad>=4){while(proxima<hoy){if(tipo!=='moto'&&(proxima.getFullYear()-mat.getFullYear())>=10)step=1;proxima.setFullYear(proxima.getFullYear()+step);}}
+  var dias=Math.ceil((proxima-hoy)/(24*60*60*1000));
+  var venc=dias<=0,urg=dias>0&&dias<60;
+  var periodo=edad<4?'Primera ITV al cumplir 4 años':step===1||edad>=10?'Anual (más de 10 años)':'Cada 2 años (4-10 años)';
+  el.innerHTML='<div class="res vis"><div class="rmain" style="color:'+(venc?'var(--red)':urg?'var(--amber)':'var(--navy)')+'">'+(venc?'⚠️ Posiblemente caducada':proxima.toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'}))+'</div><div class="rlbl">Próxima ITV estimada</div><div class="rrows"><div class="rr"><span class="rk">Antigüedad del vehículo</span><span class="rv">'+Math.floor(edad)+' años</span></div><div class="rr"><span class="rk">Periodicidad</span><span class="rv">'+periodo+'</span></div><div class="rr"><span class="rk">Estado</span><span class="rv '+(venc?'bad':urg?'warn':'good')+'">'+(venc?'⚠️ Posiblemente caducada':urg?'⏰ Caduca pronto':'✅ Al corriente')+'</span></div>'+(dias>0?'<div class="rr"><span class="rk">Días restantes</span><span class="rv '+(urg?'warn':'good')+'">'+dias+' días</span></div>':'')+'</div></div>'+(venc?'<div class="notice red" style="margin-top:8px">❌ ITV posiblemente caducada. Circular sin ITV válida es infracción grave (200€). Pide cita urgente.</div>':'')+(urg&&!venc?'<div class="notice amber" style="margin-top:8px">⏰ Menos de 60 días para la ITV. Pide cita pronto para evitar sorpresas.</div>':'');
+}
+</script>

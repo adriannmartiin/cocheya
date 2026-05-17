@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Multas DGT 2026 — Tabla de Infracciones y Puntos del Carné | CocheYa</title>
+<meta name="description" content="Consulta las multas de tráfico en España 2026: importe de la sanción, puntos que se pierden del carné y tipo de infracción (leve, grave, muy grave).">
+<link rel="canonical" href="https://cocheya.org/multas-dgt.html">
+<meta name="robots" content="index,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head><body><header class="hdr"><div class="hdr-in"><a href="/" class="logo"><div class="logo-ic">🚗</div>Coche<span>Ya</span></a><nav class="mnav"><a href="/etiqueta-dgt.html" class="nb">Etiqueta DGT</a><a href="/calculadora-itv.html" class="nb">ITV</a><a href="/consumo-combustible.html" class="nb">Combustible</a><a href="/convertidor-kw-cv.html" class="nb">Potencia kW/CV</a><a href="/coste-transferencia.html" class="nb">Transferencia</a><a href="/calculadora-ivtm.html" class="nb">IVTM</a><a href="/multas-dgt.html" class="nb on">Multas DGT</a><a href="/coche-electrico.html" class="nb">Eléctrico</a></nav></div></header><section class="hero-calc"><div style="max-width:1200px;margin:0 auto;padding:0 20px"><div class="breadcrumb"><a href="/">Inicio</a> › <span>Multas y Puntos DGT 2026</span></div><h1>🚨 Multas y Puntos <em>DGT 2026</em></h1><p>Consulta la tabla completa de infracciones de tráfico: tipo de infracción, importe de la multa, puntos que se pierden del carné de conducir y posibilidad de reducción por pronto pago.</p></div></section><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><main class="mc-sm">
+<div class="calc-box">
+  <div class="calc-title">🚨 Tabla de infracciones DGT 2026</div>
+  <div style="margin-bottom:14px">
+    <label class="flbl">Filtrar por gravedad</label>
+    <select class="fsel" id="mt-f" onchange="renderMultas(this.value)" style="max-width:280px;margin-top:4px">
+      <option value="all">Todas las infracciones</option>
+      <option value="mug">Solo Muy graves</option>
+      <option value="gr">Solo Graves</option>
+      <option value="le">Solo Leves</option>
+    </select>
+  </div>
+  <div id="result"></div>
+  <p class="infon" style="margin-top:12px">Las multas pueden reducirse un <strong>50% abonando en los primeros 20 días</strong> (pronto pago) en la mayoría de infracciones. Importes según normativa DGT vigente 2026.</p>
+</div>
+<div class="calc-box" style="background:var(--g50)">
+  <p class="stitle">ℹ️ Saldo de puntos del carné de conducir</p>
+  <table style="width:100%;border-collapse:collapse;font-size:13.5px">
+    <thead><tr style="background:var(--navy)"><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">Tipo de permiso</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px;text-align:center">Puntos iniciales</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">Recuperación</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:8px 10px">Conductor habitual (+2 años sin sanción)</td><td style="padding:8px 10px;text-align:center;font-weight:700;color:var(--green)">12 puntos</td><td style="padding:8px 10px">+2 pts/año (máx. 15)</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:8px 10px">Conductor novel (menos de 3 años)</td><td style="padding:8px 10px;text-align:center;font-weight:700;color:var(--amber)">8 puntos</td><td style="padding:8px 10px">Sube a 12 tras 3 años sin infracciones</td></tr>
+      <tr><td style="padding:8px 10px">Pérdida total (0 puntos)</td><td style="padding:8px 10px;text-align:center;font-weight:700;color:var(--red)">Retirada carné</td><td style="padding:8px 10px">Curso de sensibilización + prueba</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="related"><p class="stitle">🔗 Otras herramientas</p><div class="related-grid"><a href="/etiqueta-dgt.html" class="rel-card"><div class="rel-ic">🏷️</div><div><div class="rel-t">Etiqueta DGT</div><div class="rel-d">¿Qué etiqueta tiene tu coche?</div></div></a><a href="/calculadora-itv.html" class="rel-card"><div class="rel-ic">🔧</div><div><div class="rel-t">Próxima ITV</div><div class="rel-d">¿Cuándo te toca la ITV?</div></div></a><a href="/coche-electrico.html" class="rel-card"><div class="rel-ic">🔋</div><div><div class="rel-t">Coche Eléctrico</div><div class="rel-d">Autonomía y ahorro vs gasolina</div></div></a><a href="/coste-total-coche.html" class="rel-card"><div class="rel-ic">💰</div><div><div class="rel-t">Coste Total Anual</div><div class="rel-d">Todos los gastos de tu coche</div></div></a></div></div></main><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><footer class="ftr"><div class="ftr-in"><div class="flogo">Coche<span>Ya</span></div><p class="fdesc">Herramientas gratuitas para conductores españoles.</p><div class="flinks"><a href="/">Inicio</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></div><p class="fcopy">© 2026 CocheYa.org · Resultados orientativos.</p></div></footer></body></html><script>
+var MULTAS=[
+  {i:'Teléfono móvil al volante',t:'mug',m:200,p:6},
+  {i:'Conducción bajo influencia del alcohol (>0.60 mg/L)',t:'mug',m:1000,p:6},
+  {i:'Conducción bajo efectos de drogas',t:'mug',m:1000,p:6},
+  {i:'Exceso de velocidad >50 km/h sobre el límite',t:'mug',m:600,p:6},
+  {i:'Circulación en sentido contrario',t:'mug',m:600,p:6},
+  {i:'Saltarse semáforo en rojo',t:'mug',m:600,p:6},
+  {i:'Adelantamiento antirreglamentario con riesgo grave',t:'mug',m:500,p:6},
+  {i:'No respetar STOP/ceda causando peligro grave',t:'mug',m:500,p:4},
+  {i:'Uso de detectores/avisadores de radares',t:'mug',m:500,p:3},
+  {i:'No usar cinturón de seguridad',t:'gr',m:200,p:4},
+  {i:'No usar casco en moto o ciclomotor',t:'gr',m:200,p:4},
+  {i:'Exceso de velocidad 41-50 km/h sobre el límite',t:'gr',m:500,p:4},
+  {i:'Exceso de velocidad 31-40 km/h sobre el límite',t:'gr',m:300,p:2},
+  {i:'Exceso de velocidad 21-30 km/h sobre el límite',t:'gr',m:100,p:2},
+  {i:'Adelantamiento peligroso (sin riesgo grave)',t:'gr',m:200,p:4},
+  {i:'ITV caducada más de 2 meses',t:'gr',m:200,p:0},
+  {i:'Aparcar en zona reservada para personas con movilidad reducida',t:'gr',m:200,p:0},
+  {i:'No respetar preferencia de paso en glorieta',t:'gr',m:200,p:0},
+  {i:'Circular sin seguro obligatorio',t:'gr',m:601,p:0},
+  {i:'Exceso de velocidad 1-20 km/h sobre el límite',t:'le',m:100,p:0},
+  {i:'ITV caducada menos de 2 meses',t:'le',m:100,p:0},
+  {i:'No llevar triángulos de emergencia o kit de reflectantes',t:'le',m:200,p:0},
+  {i:'No llevar chaleco reflectante al salir del vehículo en vía',t:'le',m:200,p:0},
+];
+function renderMultas(filtro){
+  var datos=filtro==='all'?MULTAS:MULTAS.filter(function(m){return m.t===filtro});
+  var tl={mug:'Muy grave',gr:'Grave',le:'Leve'},tc={mug:'imug',gr:'igr',le:'ile'};
+  var rows=datos.map(function(m){return'<tr><td>'+m.i+'</td><td><span class="ityp '+tc[m.t]+'">'+tl[m.t]+'</span></td><td style="font-weight:700;color:var(--red);font-family:var(--fd);text-align:right">'+m.m+' €</td><td style="text-align:center">'+(m.p>0?'<span class="pts">-'+m.p+'</span>':'—')+'</td></tr>'}).join('');
+  document.getElementById('result').innerHTML='<div style="overflow-x:auto"><table class="mttbl"><thead><tr><th>Infracción</th><th>Tipo</th><th style="text-align:right">Multa</th><th>Puntos</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+}
+renderMultas('all');
+</script>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Calculadora Etiqueta DGT — CocheYa 2026</title>
+<meta name="description" content="Descubre qué etiqueta medioambiental DGT tiene tu coche: CERO, ECO, C, B o sin etiqueta. Gratis, por año y combustible.">
+<link rel="canonical" href="https://cocheya.org/etiqueta-dgt.html">
+<meta property="og:title" content="Calculadora Etiqueta DGT — CocheYa 2026"><meta property="og:description" content="Descubre qué etiqueta medioambiental DGT tiene tu coche: CERO, ECO, C, B o sin etiqueta. Gratis, por año y combustible.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://cocheya.org/etiqueta-dgt.html">
+<meta name="robots" content="index,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body><header class="hdr"><div class="hdr-in"><a href="/" class="logo"><div class="logo-ic">🚗</div>Coche<span>Ya</span></a><nav class="mnav"><a href="/etiqueta-dgt.html" class="nb on">Etiqueta DGT</a><a href="/calculadora-itv.html" class="nb">ITV</a><a href="/consumo-combustible.html" class="nb">Combustible</a><a href="/convertidor-kw-cv.html" class="nb">Potencia kW/CV</a><a href="/coste-transferencia.html" class="nb">Transferencia</a><a href="/calculadora-ivtm.html" class="nb">IVTM</a><a href="/multas-dgt.html" class="nb">Multas DGT</a><a href="/coche-electrico.html" class="nb">Eléctrico</a></nav></div></header><section class="hero-calc"><div style="max-width:1200px;margin:0 auto;padding:0 20px"><div class="breadcrumb"><a href="/">Inicio</a> › <span>Calculadora de Etiqueta DGT</span></div><h1>🏷️ Calculadora de <em>Etiqueta DGT</em></h1><p>Introduce el año de matriculación y el tipo de combustible para saber si tu coche tiene etiqueta CERO, ECO, C, B o no tiene etiqueta. Fundamental para circular en zonas ZBE.</p></div></section><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><main class="mc-sm">
+<div class="calc-box">
+  <div class="calc-title">🏷️ ¿Qué etiqueta tiene mi coche?</div>
+  <div class="cform">
+    <div class="frow">
+      <div class="fg"><label class="flbl">Año de matriculación</label><input type="number" class="finp" id="et-y" placeholder="2018" min="1970" max="2026"></div>
+      <div class="fg"><label class="flbl">Combustible</label>
+        <select class="fsel" id="et-c">
+          <option value="">— Selecciona —</option>
+          <option value="gas">Gasolina</option>
+          <option value="die">Diésel</option>
+          <option value="hbg">Híbrido no enchufable (gasolina)</option>
+          <option value="phev">Híbrido enchufable (PHEV)</option>
+          <option value="gnc">Gas natural (GNC) o GLP</option>
+          <option value="bev">Eléctrico puro (BEV)</option>
+          <option value="h2">Hidrógeno (FCEV)</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-calc" onclick="calcEtiqueta()">Ver mi etiqueta DGT</button>
+  </div>
+  <div id="result"></div>
+  <p class="infon"><strong>Nota:</strong> Resultado orientativo basado en año y combustible. Para confirmación oficial usa tu matrícula en <a href="https://sede.dgt.gob.es" target="_blank">sede.dgt.gob.es</a>.</p>
+</div>
+<div class="calc-box" style="background:var(--g50)">
+  <p class="stitle">📋 Tabla de etiquetas DGT 2026</p>
+  <table style="width:100%;border-collapse:collapse;font-size:13px">
+    <thead><tr style="background:var(--navy)"><th style="color:white;padding:8px 10px;text-align:left;font-family:var(--fd);font-size:11px">Etiqueta</th><th style="color:white;padding:8px 10px;text-align:left;font-family:var(--fd);font-size:11px">Vehículo</th><th style="color:white;padding:8px 10px;text-align:left;font-family:var(--fd);font-size:11px">Restricciones ZBE</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:8px 10px"><span class="dgt-badge dgt-cero" style="width:36px;height:36px;font-size:14px;display:inline-flex">0</span></td><td style="padding:8px 10px">Eléctrico puro, hidrógeno</td><td style="padding:8px 10px;color:var(--green);font-weight:700">✅ Sin restricciones</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:8px 10px"><span class="dgt-badge dgt-eco" style="width:36px;height:36px;font-size:12px;display:inline-flex">ECO</span></td><td style="padding:8px 10px">PHEV, GNC/GLP (Euro 5+, desde ~2009)</td><td style="padding:8px 10px;color:var(--green)">✅ Circula en ZBE</td></tr>
+      <tr><td style="padding:8px 10px"><span class="dgt-badge dgt-c" style="width:36px;height:36px;font-size:18px;display:inline-flex">C</span></td><td style="padding:8px 10px">Gasolina desde 2006 · Diésel desde 2014</td><td style="padding:8px 10px;color:var(--amber)">⚠️ Episodios leves: OK</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:8px 10px"><span class="dgt-badge dgt-b" style="width:36px;height:36px;font-size:18px;display:inline-flex">B</span></td><td style="padding:8px 10px">Gasolina 2000-2005 · Diésel 2006-2013</td><td style="padding:8px 10px;color:var(--amber)">⚠️ Restricciones frecuentes</td></tr>
+      <tr><td style="padding:8px 10px"><span class="dgt-badge dgt-sin" style="width:36px;height:36px;font-size:11px;display:inline-flex">—</span></td><td style="padding:8px 10px">Gasolina pre-2000 · Diésel pre-2006</td><td style="padding:8px 10px;color:var(--red);font-weight:700">❌ Prohibido en ZBE</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="related"><p class="stitle">🔗 Otras herramientas</p><div class="related-grid"><a href="/calculadora-ivtm.html" class="rel-card"><div class="rel-ic">🏛️</div><div><div class="rel-t">Calculadora IVTM</div><div class="rel-d">Impuesto de circulación anual</div></div></a><a href="/coche-electrico.html" class="rel-card"><div class="rel-ic">🔋</div><div><div class="rel-t">Coche Eléctrico</div><div class="rel-d">Autonomía y ahorro vs gasolina</div></div></a><a href="/antiguedad-matricula.html" class="rel-card"><div class="rel-ic">📅</div><div><div class="rel-t">Antigüedad del Coche</div><div class="rel-d">Edad, Euro norm y depreciación</div></div></a><a href="/multas-dgt.html" class="rel-card"><div class="rel-ic">🚨</div><div><div class="rel-t">Multas DGT</div><div class="rel-d">Infracciones, importes y puntos</div></div></a></div></div></main><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><footer class="ftr"><div class="ftr-in">
+  <div class="flogo">Coche<span>Ya</span></div>
+  <p class="fdesc">Herramientas gratuitas para conductores españoles. Sin registro, sin datos personales.</p>
+  <div class="flinks"><a href="/">Inicio</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></div>
+  <p class="fcopy">© 2026 CocheYa.org · Los resultados son orientativos. Consulta siempre fuentes oficiales.</p>
+</div></footer>
+</body></html><script>
+function calcEtiqueta(){
+  var y=parseInt(document.getElementById('et-y').value);
+  var c=document.getElementById('et-c').value;
+  var el=document.getElementById('result');
+  if(!y||!c){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ Completa todos los campos</p>';return}
+  if(y<1970||y>2026){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ Año entre 1970 y 2026</p>';return}
+  var et,cls,desc,restr;
+  if(c==='bev'||c==='h2'){et='0';cls='cero';desc='Vehículo eléctrico o de hidrógeno. Cero emisiones directas. Sin restricciones en ZBE.';restr='✅ Sin restricciones en ZBE · ✅ Aparcamiento bonificado · ✅ Peajes bonificados';}
+  else if(c==='phev'||c==='gnc'){if(y>=2009){et='ECO';cls='eco';desc='Bajas emisiones (PHEV o gas natural/GLP con Euro 5+). Alta libertad en ZBE.';restr='✅ Circula en ZBE · ✅ Aparcamiento bonificado en muchas ciudades';}else{et='B';cls='b';desc='Vehículo híbrido o de gas con norma Euro anterior a 5.';restr='⚠️ Posibles restricciones en ZBE';}}
+  else if(c==='gas'||c==='hbg'){if(y<2000){et='—';cls='sin';desc='Gasolina pre-Euro 3 (anterior a 2000). Sin etiqueta DGT.';restr='❌ Prohibido en ZBE · ❌ Restringido en Madrid Central y otras ciudades';}else if(y<2006){et='B';cls='b';desc='Gasolina Euro 3 (2000-2005). Bajas emisiones relativas.';restr='⚠️ Restricciones en episodios de alta contaminación';}else{et='C';cls='c';desc='Gasolina Euro 4+ (2006+). Emisiones medias. Circula en la mayoría de escenarios.';restr='✅ Episodios leves: sin restricciones · ⚠️ Posibles restricciones en episodios muy graves';}}
+  else if(c==='die'){if(y<2006){et='—';cls='sin';desc='Diésel pre-Euro 4 (anterior a 2006). Sin etiqueta DGT.';restr='❌ Prohibido en ZBE · ❌ Restringido en Madrid Central y otras ciudades';}else if(y<2014){et='B';cls='b';desc='Diésel Euro 4 (2006-2013). Bajas emisiones relativas.';restr='⚠️ Restricciones en episodios de alta contaminación';}else{et='C';cls='c';desc='Diésel Euro 5/6 (2014+). Emisiones controladas.';restr='✅ Episodios leves: sin restricciones · ⚠️ Posibles restricciones en episodios muy graves';}}
+  el.innerHTML='<div class="dgt-wrap"><div class="dgt-badge dgt-'+cls+'">'+et+'</div><div><div class="dgt-t">Etiqueta '+et+(et==='0'?' — CERO':'')+'</div><div class="dgt-d">'+desc+'</div><div class="dgt-r">'+restr+'</div></div></div>'+(cls==='sin'?'<div class="notice red" style="margin-top:8px">❌ Sin etiqueta: máximas restricciones en ZBE. Considera que circular en episodios de contaminación puede suponer multas de 200€ o más.</div>':'')+(cls==='b'?'<div class="notice amber" style="margin-top:8px">⚠️ Consulta las restricciones específicas de tu ciudad, ya que varían entre municipios.</div>':'');
+}
+</script>

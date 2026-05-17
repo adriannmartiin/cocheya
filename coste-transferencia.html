@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Calculadora de Transferencia de Vehículo — ITP y Costes | CocheYa 2026</title>
+<meta name="description" content="Calcula el coste total de la transferencia de un vehículo de segunda mano: ITP por comunidad autónoma, tasa DGT y gastos de gestoría.">
+<link rel="canonical" href="https://cocheya.org/coste-transferencia.html">
+<meta name="robots" content="index,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head><body><header class="hdr"><div class="hdr-in"><a href="/" class="logo"><div class="logo-ic">🚗</div>Coche<span>Ya</span></a><nav class="mnav"><a href="/etiqueta-dgt.html" class="nb">Etiqueta DGT</a><a href="/calculadora-itv.html" class="nb">ITV</a><a href="/consumo-combustible.html" class="nb">Combustible</a><a href="/convertidor-kw-cv.html" class="nb">Potencia kW/CV</a><a href="/coste-transferencia.html" class="nb on">Transferencia</a><a href="/calculadora-ivtm.html" class="nb">IVTM</a><a href="/multas-dgt.html" class="nb">Multas DGT</a><a href="/coche-electrico.html" class="nb">Eléctrico</a></nav></div></header><section class="hero-calc"><div style="max-width:1200px;margin:0 auto;padding:0 20px"><div class="breadcrumb"><a href="/">Inicio</a> › <span>Calculadora de Transferencia de Vehículo</span></div><h1>📋 Calculadora de <em>Transferencia de Vehículo</em></h1><p>Estima el coste total de comprar un coche de segunda mano: Impuesto de Transmisiones Patrimoniales (ITP) según tu comunidad autónoma, tasa DGT y gastos de gestoría.</p></div></section><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><main class="mc-sm">
+<div class="calc-box">
+  <div class="calc-title">📋 ¿Cuánto me cuesta la transferencia?</div>
+  <div class="cform">
+    <div class="frow">
+      <div class="fg"><label class="flbl">Precio acordado del vehículo (€)</label><input type="number" class="finp" id="tr-p" placeholder="8000" min="0"></div>
+      <div class="fg"><label class="flbl">Comunidad Autónoma del comprador</label>
+        <select class="fsel" id="tr-ccaa">
+          <option value="4,0">Andalucía (4%)</option>
+          <option value="4,0">Aragón (4%)</option>
+          <option value="4,0">Asturias (4%)</option>
+          <option value="4,0">Baleares (4%)</option>
+          <option value="0,1">Canarias (0% ITP — aplica IGIC)</option>
+          <option value="4,0">Cantabria (4%)</option>
+          <option value="4,0">Castilla-La Mancha (4%)</option>
+          <option value="4,0">Castilla y León (4%)</option>
+          <option value="4,0">Cataluña (4%)</option>
+          <option value="0,0">Ceuta (0%)</option>
+          <option value="4,0">C. Valenciana (4%)</option>
+          <option value="4,0">Extremadura (4%)</option>
+          <option value="4,0">Galicia (4%)</option>
+          <option value="4,0">La Rioja (4%)</option>
+          <option value="4,0">Madrid (4%)</option>
+          <option value="0,0">Melilla (0%)</option>
+          <option value="4,0">Murcia (4%)</option>
+          <option value="4,0">Navarra (4%)</option>
+          <option value="4,0">País Vasco (4%)</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-calc" onclick="calcTrans()">Calcular coste total</button>
+  </div>
+  <div id="result"></div>
+  <p class="infon">El ITP se aplica sobre el <strong>mayor</strong> entre el precio de venta y el valor de mercado según las tablas de Hacienda. Si vendes muy por debajo del mercado, Hacienda puede girar una liquidación complementaria.</p>
+</div>
+<div class="calc-box" style="background:var(--g50)">
+  <p class="stitle">📄 Documentos necesarios para la transferencia</p>
+  <ul style="font-size:13.5px;color:var(--g600);line-height:2;padding-left:20px">
+    <li>Permiso de circulación original del vendedor</li>
+    <li>Ficha técnica del vehículo (ITV al día)</li>
+    <li>DNI/NIE del vendedor y comprador</li>
+    <li>Contrato de compraventa (firmado por ambas partes)</li>
+    <li>Justificante de pago del ITP (Modelo 620 o 600)</li>
+    <li>Tasa DGT (disponible en <a href="https://sede.dgt.gob.es" target="_blank" style="color:var(--orange)">sede.dgt.gob.es</a>)</li>
+  </ul>
+</div>
+<div class="related"><p class="stitle">🔗 Otras herramientas</p><div class="related-grid"><a href="/calculadora-ivtm.html" class="rel-card"><div class="rel-ic">🏛️</div><div><div class="rel-t">IVTM</div><div class="rel-d">Impuesto anual de circulación</div></div></a><a href="/calculadora-itv.html" class="rel-card"><div class="rel-ic">🔧</div><div><div class="rel-t">Próxima ITV</div><div class="rel-d">¿Cuándo te toca?</div></div></a><a href="/coste-total-coche.html" class="rel-card"><div class="rel-ic">💰</div><div><div class="rel-t">Coste Total Anual</div><div class="rel-d">Todos los gastos de tu coche</div></div></a><a href="/etiqueta-dgt.html" class="rel-card"><div class="rel-ic">🏷️</div><div><div class="rel-t">Etiqueta DGT</div><div class="rel-d">¿Qué etiqueta tiene tu coche?</div></div></a></div></div></main><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><footer class="ftr"><div class="ftr-in"><div class="flogo">Coche<span>Ya</span></div><p class="fdesc">Herramientas gratuitas para conductores españoles.</p><div class="flinks"><a href="/">Inicio</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></div><p class="fcopy">© 2026 CocheYa.org · Resultados orientativos.</p></div></footer></body></html><script>
+function calcTrans(){
+  var precio=parseFloat(document.getElementById('tr-p').value),sel=document.getElementById('tr-ccaa'),vals=sel.value.split(','),pct=parseFloat(vals[0]),canarias=vals[1]==='1',el=document.getElementById('result');
+  if(!precio||precio<=0){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ Introduce el precio del vehículo</p>';return}
+  var itp=precio*(pct/100),dgt=55.70,gest=80,total=itp+dgt+gest;
+  el.innerHTML='<div class="res vis"><div class="rmain">'+total.toFixed(2)+' €</div><div class="rlbl">Coste total estimado de la transferencia</div><div class="rrows"><div class="rr"><span class="rk">ITP ('+pct+'% × '+precio.toLocaleString('es-ES')+' €)</span><span class="rv warn">'+itp.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Tasa DGT (transferencia)</span><span class="rv">'+dgt.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Gestoría (estimado)</span><span class="rv">'+gest.toFixed(2)+' €</span></div><div class="rr sep-r"><span class="rk" style="font-weight:700">TOTAL ESTIMADO</span><span class="rv" style="font-size:16px">'+total.toFixed(2)+' €</span></div></div></div>'+(canarias?'<div class="notice orange" style="margin-top:8px">En Canarias no aplica ITP sino el IGIC. El resultado del impuesto es 0€, pero deberás liquidar el IGIC correspondiente. Consulta con un gestor.</div>':'');
+}
+</script>

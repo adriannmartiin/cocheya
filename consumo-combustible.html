@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Calculadora de Consumo y Coste de Combustible | CocheYa 2026</title>
+<meta name="description" content="Calcula cuánto te cuesta un trayecto en gasolina o diésel, el gasto mensual y el coste anual según el consumo de tu coche.">
+<link rel="canonical" href="https://cocheya.org/consumo-combustible.html">
+<meta name="robots" content="index,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head><body><header class="hdr"><div class="hdr-in"><a href="/" class="logo"><div class="logo-ic">🚗</div>Coche<span>Ya</span></a><nav class="mnav"><a href="/etiqueta-dgt.html" class="nb">Etiqueta DGT</a><a href="/calculadora-itv.html" class="nb">ITV</a><a href="/consumo-combustible.html" class="nb on">Combustible</a><a href="/convertidor-kw-cv.html" class="nb">Potencia kW/CV</a><a href="/coste-transferencia.html" class="nb">Transferencia</a><a href="/calculadora-ivtm.html" class="nb">IVTM</a><a href="/multas-dgt.html" class="nb">Multas DGT</a><a href="/coche-electrico.html" class="nb">Eléctrico</a></nav></div></header><section class="hero-calc"><div style="max-width:1200px;margin:0 auto;padding:0 20px"><div class="breadcrumb"><a href="/">Inicio</a> › <span>Calculadora de Coste de Combustible</span></div><h1>⛽ Calculadora de <em>Coste de Combustible</em></h1><p>Introduce los kilómetros del trayecto, el consumo de tu coche y el precio de la gasolina o diésel para calcular el coste exacto por viaje, al mes y al año.</p></div></section><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><main class="mc-sm">
+<div class="calc-box">
+  <div class="calc-title">⛽ ¿Cuánto me cuesta el combustible?</div>
+  <div class="cform">
+    <div class="frow">
+      <div class="fg"><label class="flbl">Distancia del trayecto (km)</label><input type="number" class="finp" id="cb-km" placeholder="300" min="1"></div>
+      <div class="fg"><label class="flbl">Consumo del coche (L/100km)</label><input type="number" class="finp" id="cb-c" placeholder="7.5" step="0.1" min="1"></div>
+    </div>
+    <div class="frow">
+      <div class="fg"><label class="flbl">Precio combustible (€/litro)</label><input type="number" class="finp" id="cb-p" placeholder="1.65" step="0.01" min="0.5"></div>
+      <div class="fg"><label class="flbl">Km mensuales (opcional)</label><input type="number" class="finp" id="cb-m" placeholder="1200" min="0"></div>
+    </div>
+    <button class="btn-calc" onclick="calcComb()">Calcular coste de combustible</button>
+  </div>
+  <div id="result"></div>
+  <p class="infon">Consulta el precio del combustible actualizado en <a href="https://geoportalgasolineras.es" target="_blank">geoportalgasolineras.es</a> (Ministerio para la Transición Ecológica).</p>
+</div>
+<div class="calc-box" style="background:var(--g50)">
+  <p class="stitle">📊 Consumos medios por tipo de vehículo (referencia)</p>
+  <table style="width:100%;border-collapse:collapse;font-size:13.5px">
+    <thead><tr style="background:var(--navy)"><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">Tipo de vehículo</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px;text-align:center">Consumo ciudad</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px;text-align:center">Consumo carretera</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:8px 10px">Utilitario pequeño (gasolina)</td><td style="padding:8px 10px;text-align:center">7-9 L/100km</td><td style="padding:8px 10px;text-align:center">5-6.5 L/100km</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:8px 10px">Turismo mediano (gasolina)</td><td style="padding:8px 10px;text-align:center">9-12 L/100km</td><td style="padding:8px 10px;text-align:center">6.5-8 L/100km</td></tr>
+      <tr><td style="padding:8px 10px">Turismo mediano (diésel)</td><td style="padding:8px 10px;text-align:center">6-8 L/100km</td><td style="padding:8px 10px;text-align:center">4.5-6 L/100km</td></tr>
+      <tr style="background:var(--g50)"><td style="padding:8px 10px">SUV / 4x4</td><td style="padding:8px 10px;text-align:center">11-15 L/100km</td><td style="padding:8px 10px;text-align:center">7-10 L/100km</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="related"><p class="stitle">🔗 Otras herramientas</p><div class="related-grid"><a href="/coche-electrico.html" class="rel-card"><div class="rel-ic">🔋</div><div><div class="rel-t">Coche Eléctrico</div><div class="rel-d">¿Cuánto ahorras vs gasolina?</div></div></a><a href="/coste-total-coche.html" class="rel-card"><div class="rel-ic">💰</div><div><div class="rel-t">Coste Total Anual</div><div class="rel-d">Todos los gastos de tu coche</div></div></a><a href="/convertidor-kw-cv.html" class="rel-card"><div class="rel-ic">⚡</div><div><div class="rel-t">Convertidor kW/CV</div><div class="rel-d">Convierte potencia fácilmente</div></div></a><a href="/etiqueta-dgt.html" class="rel-card"><div class="rel-ic">🏷️</div><div><div class="rel-t">Etiqueta DGT</div><div class="rel-d">¿Qué etiqueta tiene tu coche?</div></div></a></div></div></main><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><footer class="ftr"><div class="ftr-in"><div class="flogo">Coche<span>Ya</span></div><p class="fdesc">Herramientas gratuitas para conductores españoles.</p><div class="flinks"><a href="/">Inicio</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></div><p class="fcopy">© 2026 CocheYa.org · Resultados orientativos.</p></div></footer></body></html><script>
+function calcComb(){
+  var km=parseFloat(document.getElementById('cb-km').value),con=parseFloat(document.getElementById('cb-c').value),pre=parseFloat(document.getElementById('cb-p').value),mes=parseFloat(document.getElementById('cb-m').value)||0,el=document.getElementById('result');
+  if(!km||!con||!pre){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ Completa los campos obligatorios</p>';return}
+  var lit=km*con/100,coste=lit*pre,pkm=coste/km;
+  var html='<div class="res vis"><div class="rmain">'+coste.toFixed(2)+' €</div><div class="rlbl">Coste del trayecto de '+km.toLocaleString('es-ES')+' km</div><div class="rrows"><div class="rr"><span class="rk">Litros necesarios</span><span class="rv">'+lit.toFixed(2)+' L</span></div><div class="rr"><span class="rk">Coste por km</span><span class="rv">'+pkm.toFixed(3)+' €/km</span></div><div class="rr"><span class="rk">Precio combustible</span><span class="rv">'+pre.toFixed(2)+' €/L</span></div>';
+  if(mes>0){var lm=mes*con/100,cm=lm*pre,ca=cm*12;html+='<div class="rr"><span class="rk">Litros al mes</span><span class="rv">'+lm.toFixed(1)+' L</span></div><div class="rr"><span class="rk">Gasto mensual</span><span class="rv warn">'+cm.toFixed(2)+' €</span></div><div class="rr"><span class="rk">Gasto anual ('+mes.toLocaleString('es-ES')+' km/mes)</span><span class="rv bad">'+ca.toFixed(2)+' €</span></div>';}
+  html+='</div></div>';el.innerHTML=html;
+}
+</script>

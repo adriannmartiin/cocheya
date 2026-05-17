@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Antigüedad del Coche por Año — Norma Euro y Depreciación | CocheYa 2026</title>
+<meta name="description" content="Introduce el año de matriculación y descubre la antigüedad del coche, la norma Euro, la etiqueta DGT estimada y la fase de depreciación.">
+<link rel="canonical" href="https://cocheya.org/antiguedad-matricula.html">
+<meta name="robots" content="index,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head><body><header class="hdr"><div class="hdr-in"><a href="/" class="logo"><div class="logo-ic">🚗</div>Coche<span>Ya</span></a><nav class="mnav"><a href="/etiqueta-dgt.html" class="nb">Etiqueta DGT</a><a href="/calculadora-itv.html" class="nb">ITV</a><a href="/consumo-combustible.html" class="nb">Combustible</a><a href="/convertidor-kw-cv.html" class="nb">Potencia kW/CV</a><a href="/coste-transferencia.html" class="nb">Transferencia</a><a href="/calculadora-ivtm.html" class="nb">IVTM</a><a href="/multas-dgt.html" class="nb">Multas DGT</a><a href="/coche-electrico.html" class="nb">Eléctrico</a></nav></div></header><section class="hero-calc"><div style="max-width:1200px;margin:0 auto;padding:0 20px"><div class="breadcrumb"><a href="/">Inicio</a> › <span>Antigüedad del Coche por Año de Matrícula</span></div><h1>📅 Antigüedad del Coche <em>por Año de Matrícula</em></h1><p>Introduce el año de matriculación de tu vehículo para conocer su antigüedad exacta, la norma Euro que le corresponde, la etiqueta DGT estimada y en qué fase de depreciación se encuentra.</p></div></section><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><main class="mc-sm">
+<div class="calc-box">
+  <div class="calc-title">📅 ¿Cuántos años tiene mi coche?</div>
+  <div class="cform">
+    <div class="frow">
+      <div class="fg"><label class="flbl">Año de matriculación</label><input type="number" class="finp" id="ag-y" placeholder="2015" min="1960" max="2026"></div>
+      <div class="fg"><label class="flbl">Combustible</label>
+        <select class="fsel" id="ag-c">
+          <option value="gas">Gasolina</option>
+          <option value="die">Diésel</option>
+          <option value="phev">Híbrido enchufable (PHEV)</option>
+          <option value="bev">Eléctrico (BEV)</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-calc" onclick="calcAg()">Consultar antigüedad</button>
+  </div>
+  <div id="result"></div>
+</div>
+<div class="calc-box" style="background:var(--g50)">
+  <p class="stitle">📋 Normas Euro por año de matriculación</p>
+  <table style="width:100%;border-collapse:collapse;font-size:13px">
+    <thead><tr style="background:var(--navy)"><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">Norma Euro</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">Gasolina (aprox.)</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">Diésel (aprox.)</th><th style="color:white;padding:8px 10px;font-family:var(--fd);font-size:11px">Etiqueta</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:7px 10px;font-weight:700">Euro 1/2</td><td style="padding:7px 10px">Antes de 1997</td><td style="padding:7px 10px">Antes de 2001</td><td style="padding:7px 10px"><span style="background:#6b7280;color:white;padding:2px 7px;border-radius:100px;font-size:11px;font-weight:700">Sin etiqueta</span></td></tr>
+      <tr style="background:var(--g50)"><td style="padding:7px 10px;font-weight:700">Euro 3</td><td style="padding:7px 10px">1997-2005</td><td style="padding:7px 10px">2001-2005</td><td style="padding:7px 10px"><span style="background:#e6b800;color:#1a1a1a;padding:2px 7px;border-radius:100px;font-size:11px;font-weight:700">Etiqueta B</span></td></tr>
+      <tr><td style="padding:7px 10px;font-weight:700">Euro 4</td><td style="padding:7px 10px">2005-2009</td><td style="padding:7px 10px">2005-2010</td><td style="padding:7px 10px"><span style="background:#1a8535;color:white;padding:2px 7px;border-radius:100px;font-size:11px;font-weight:700">Etiqueta C</span></td></tr>
+      <tr style="background:var(--g50)"><td style="padding:7px 10px;font-weight:700">Euro 5</td><td style="padding:7px 10px">2009-2014</td><td style="padding:7px 10px">2010-2014</td><td style="padding:7px 10px"><span style="background:#1a8535;color:white;padding:2px 7px;border-radius:100px;font-size:11px;font-weight:700">Etiqueta C</span></td></tr>
+      <tr><td style="padding:7px 10px;font-weight:700">Euro 6</td><td style="padding:7px 10px">2014 en adelante</td><td style="padding:7px 10px">2014 en adelante</td><td style="padding:7px 10px"><span style="background:#1a8535;color:white;padding:2px 7px;border-radius:100px;font-size:11px;font-weight:700">Etiqueta C</span></td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="related"><p class="stitle">🔗 Otras herramientas</p><div class="related-grid"><a href="/etiqueta-dgt.html" class="rel-card"><div class="rel-ic">🏷️</div><div><div class="rel-t">Etiqueta DGT</div><div class="rel-d">Calcula tu etiqueta exacta</div></div></a><a href="/calculadora-itv.html" class="rel-card"><div class="rel-ic">🔧</div><div><div class="rel-t">Próxima ITV</div><div class="rel-d">¿Cuándo te toca la ITV?</div></div></a><a href="/coste-total-coche.html" class="rel-card"><div class="rel-ic">💰</div><div><div class="rel-t">Coste Total Anual</div><div class="rel-d">Todos los gastos juntos</div></div></a><a href="/consumo-combustible.html" class="rel-card"><div class="rel-ic">⛽</div><div><div class="rel-t">Coste Combustible</div><div class="rel-d">Gasto por viaje, mes y año</div></div></a></div></div></main><div class="adw"><span class="adlbl">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><footer class="ftr"><div class="ftr-in"><div class="flogo">Coche<span>Ya</span></div><p class="fdesc">Herramientas gratuitas para conductores españoles.</p><div class="flinks"><a href="/">Inicio</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></div><p class="fcopy">© 2026 CocheYa.org · Resultados orientativos.</p></div></footer></body></html><script>
+function calcAg(){
+  var y=parseInt(document.getElementById('ag-y').value),c=document.getElementById('ag-c').value,el=document.getElementById('result');
+  if(!y||y<1960||y>2026){el.innerHTML='<p style="color:var(--red);font-size:13px;margin-top:8px">⚠️ Introduce un año entre 1960 y 2026</p>';return}
+  var hoy=new Date().getFullYear(),edad=hoy-y;
+  var euro,etiq,etClass;
+  if(c==='bev'){euro='N/A (eléctrico)';etiq='CERO';etClass='cero';}
+  else if(c==='phev'){euro=y>=2009?'Euro 5/6':'Euro 4';etiq=y>=2009?'ECO':'B';etClass=y>=2009?'eco':'b';}
+  else if(c==='gas'){if(y<1997){euro='Euro 1/2';etiq='Sin etiqueta';etClass='sin';}else if(y<2005){euro='Euro 3';etiq='B';etClass='b';}else if(y<2009){euro='Euro 4';etiq='C';etClass='c';}else if(y<2014){euro='Euro 5';etiq='C';etClass='c';}else{euro='Euro 6';etiq='C';etClass='c';}}
+  else{if(y<2001){euro='Euro 1/2';etiq='Sin etiqueta';etClass='sin';}else if(y<2006){euro='Euro 3';etiq='Sin etiqueta';etClass='sin';}else if(y<2010){euro='Euro 4';etiq='B';etClass='b';}else if(y<2014){euro='Euro 5';etiq='C';etClass='c';}else{euro='Euro 6';etiq='C';etClass='c';}}
+  var dep,depCls;
+  if(edad<=2){dep='Depreciación máxima (25-30% en los 2 primeros años)';depCls='bad';}
+  else if(edad<=5){dep='Depreciación alta (40-50% respecto al precio nuevo)';depCls='warn';}
+  else if(edad<=10){dep='Depreciación moderada (55-70% respecto al precio nuevo)';depCls='warn';}
+  else if(edad<=20){dep='Depreciación estabilizada (+70% del valor inicial)';depCls='good';}
+  else{dep='Vehículo antiguo — valor residual bajo o en recuperación (clásico)';depCls='good';}
+  var hist=edad>=30?'<div class="notice blue" style="margin-top:8px">🏆 Este vehículo puede tener derecho a matricularse como <strong>Vehículo Histórico</strong> (más de 30 años). Consulta en el <a href="https://sede.dgt.gob.es" target="_blank">portal DGT</a>.</div>':'';
+  el.innerHTML='<div class="res vis"><div class="rmain">'+edad+' años</div><div class="rlbl">Antigüedad del vehículo matriculado en '+y+'</div><div class="rrows"><div class="rr"><span class="rk">Año de matriculación</span><span class="rv">'+y+'</span></div><div class="rr"><span class="rk">Antigüedad</span><span class="rv">'+edad+' años</span></div><div class="rr"><span class="rk">Norma Euro estimada</span><span class="rv">'+euro+'</span></div><div class="rr"><span class="rk">Etiqueta DGT estimada</span><span class="rv"><span class="dgt-badge dgt-'+etClass+'" style="width:28px;height:28px;font-size:12px;display:inline-flex;margin-right:6px">'+etiq+'</span>'+etiq+'</span></div><div class="rr"><span class="rk">Fase de depreciación</span><span class="rv '+depCls+'" style="font-size:11.5px">'+dep+'</span></div></div></div>'+hist;
+}
+</script>
